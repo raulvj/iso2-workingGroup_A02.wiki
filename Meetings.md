@@ -1,0 +1,1 @@
+Here you can find a registry of all meetings: a brief description and the day when it took place
