@@ -1,15 +1,17 @@
 # WIKI
-Welcome to the repository of the course Software Engineering 2. Here you will find all the projects, documentation and information needed about all the work done by the members of Group A02. [2019/2020]
 
-Group members:
-  - José Calzado Piedrabuena
-  - Aaron Rodríguez-Barbero González
-  - Enrique Rodríguez Villafranca
-  - Raúl Valentín Jorge
+Welcome to the Wiki of the project for Software Engineering 2. 
+
+First of all, we must introduce the group members:
+  * José Calzado Piedrabuena
+  * Aaron Rodríguez-Barbero González
+  * Enrique Rodríguez Villafranca
+  * Raúl Valentín Jorge
 
 
-Some interesting links:
+Also, it would be interesting to take a look at these links:
   * Twitter: https://twitter.com/SODESberna
   * Google Site: https://sites.google.com/view/sodes
   * Google Group: https://groups.google.com/forum/#!forum/sodes-group
-
+  * Work tracking: https://github.com/raulvj/iso2-workingGroup_A02/wiki/WorkTracking
+ 
