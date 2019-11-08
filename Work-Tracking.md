@@ -21,4 +21,6 @@ The 10/30/19 we had our fourth meeting. All the info about it is on the next lin
 Last weekly workday we created a Business processes file to better specify how we do the things in our company. Check it out in this link: https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing
 ### Software Requirements Analysis Process
 We realised our requirements document wasn't according to our new Business Processes so we made it right, here's the link: 
-
+## Fifth Meeting
+Today, 11/08/19 we had our fifth meeting.Important changes on the way of working. Check it out on the next link: 
+https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing
