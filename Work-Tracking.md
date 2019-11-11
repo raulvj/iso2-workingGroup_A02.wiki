@@ -24,3 +24,9 @@ We realised our requirements document wasn't according to our new Business Proce
 ## Fifth Meeting
 Today, 11/08/19 we had our fifth meeting.Important changes on the way of working. Check it out on the next link: 
 https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing
+## Planning the future
+Yesterday, 11/10/19 the planification was finished. Everything about it is contained on this 2 files:
+https://drive.google.com/file/d/1XLpEgdokOq5Z_WLJxwC3GHzff3fCV-tB/view?usp=sharing
+https://docs.google.com/spreadsheets/d/1F_sVl517GFbKC-7HhicwZ3YvJVEYgYV_jfRcJ0l977I/edit?usp=sharing
+## Iterating over the project
+Yesterday 11/10/19 the apropiate github branched were created and today 11/11/19 the iterations 1 & 2 have begun.
