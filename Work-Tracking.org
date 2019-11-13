@@ -22,7 +22,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 *** /Software Requirements Analysis Process v1.0/
 /We realised our requirements document wasn't according to our new Business Processes so we made it right, here's the link: [[https://drive.google.com/file/d/1AOY-Y-IluIvys54rsfkXdUQJfzZaKIBf/view?usp=sharing][Software Requirements]]/
 * Fifth Meeting
-/Today,/ *11/08/19* /we had our fifth meeting.Important changes on the way of working. Check it out on the next link: [[https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing][Meeting Report 5]]/
+/Today/, *11/08/19* /we had our fifth meeting.Important changes on the way of working. Check it out on the next link: [[https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing][Meeting Report 5]]/
 ** /Planning the future/
 /Yesterday/, *11/10/19* /the planification was finished. Everything about it is contained on this 2 files: [[https://drive.google.com/file/d/1XLpEgdokOq5Z_WLJxwC3GHzff3fCV-tB/view?usp=sharing][Project Planification]]/
 /[[https://docs.google.com/spreadsheets/d/1F_sVl517GFbKC-7HhicwZ3YvJVEYgYV_jfRcJ0l977I/edit?usp=sharing][Agenda]]/
