@@ -12,12 +12,12 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /The 10/18/19 we had our third meeting. Check all the info in this link: [[https://drive.google.com/file/d/1iwZaXCWFKf-f626PkwcOHgMzwlJp0wR-/view?usp=sharing][Meeting Report 3]]/
 ** /We finally conquer Github/
 /If you have checked our last meeting report, you will know that we divided Github & Maven between our workers. Our github workers have been fast and we have finally been able to configure Github./
-** /Requirements !!/
+** /First step/
 /Besides our Github conquer, last weekly workday we also extracted requirements. Check it out in this link: [[https://drive.google.com/file/d/1FWnjZTxHtZK-XPDonHuMVrNYE4URm9xY/view?usp=sharing][Requirements]]/
 * Fourth Meeting
 /The 10/30/19 we had our fourth meeting. All the info about it is on the next link: [[https://drive.google.com/file/d/1Dh7_U0fTN4P3nGltRuX2KXVdfjfp9tpv/view?usp=sharing][Meeting Report 4]]/
 ** /Growing in maturity/
-*** /Business Processes/
+*** /Business Processes v1.0/
 /Last weekly workday we created a Business processes file to better specify how we do the things in our company. Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes]]/
 *** /Software Requirements Analysis Process v1.0/
 /We realised our requirements document wasn't according to our new Business Processes so we made it right, here's the link: [[https://drive.google.com/file/d/1AOY-Y-IluIvys54rsfkXdUQJfzZaKIBf/view?usp=sharing][Software Requirements]]/
@@ -28,3 +28,5 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /[[https://docs.google.com/spreadsheets/d/1F_sVl517GFbKC-7HhicwZ3YvJVEYgYV_jfRcJ0l977I/edit?usp=sharing][Agenda]]/
 ** /Iterating over the project/
 /Yesterday 11/10/19 the apropiate github branched were created and today 11/11/19 the iterations 1 & 2 have begun./
+* Skyrocketing Meeting
+/Today, 11/13/19 an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve, said changes will be added below in this section./
