@@ -24,7 +24,8 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 * Fifth Meeting
 /Today/, *11/08/19* /we had our fifth meeting.Important changes on the way of working. Check it out on the next link: [[https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing][Meeting Report 5]]/
 ** /Planning the future/
-/Yesterday/, *11/10/19* /the planification was finished. Everything about it is contained on this 2 files: [[https://drive.google.com/file/d/1XLpEgdokOq5Z_WLJxwC3GHzff3fCV-tB/view?usp=sharing][Project Planification]]/ | 
+/Yesterday/, *11/10/19* /the planification was finished. Everything about it is contained on this 2 files: [[https://drive.google.com/file/d/1XLpEgdokOq5Z_WLJxwC3GHzff3fCV-tB/view?usp=sharing][Project Planification]]/
+|
 /[[https://drive.google.com/file/d/18gxSvF-OVeNajbB1BKf8sDKsKsEiUoVV/view?usp=sharing][Agenda&Costs]]/
 ** /Iterating over the project/
 /Yesterday/, *11/10/19* /the apropiate github branched were created and today 11/11/19 the iterations 1 & 2 have begun./
