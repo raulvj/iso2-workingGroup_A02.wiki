@@ -2,7 +2,7 @@
 
 Welcome to the Wiki of the project for Software Engineering 2. 
 
-First of all, we must introduce the group members:
+First of all, we would like to  introduce the group members:
   * José Calzado Piedrabuena
   * Aaron Rodríguez-Barbero González
   * Enrique Rodríguez Villafranca
