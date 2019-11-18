@@ -29,7 +29,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /[[https://drive.google.com/file/d/18gxSvF-OVeNajbB1BKf8sDKsKsEiUoVV/view?usp=sharing][Agenda&Costs]]/
 * Iterating over the project. Week 1
 /Yesterday/, *11/10/19* /the apropiate github branched were created and today 11/11/19 the iterations 1 & 2 have begun./
-** /Skyrocketing Meeting/
+** Skyrocketing Meeting
 /Today/, *11/13/19* /an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve, said changes will be added below in this section./
 ** /Iteration 2. Pull request/
 /Today/, *11/15/19* /with the corresponding improvements to the several iteration 2 steps, by means of the VP code generation feature, the pull request has been generated. you can see both the commit and the push request here:/
