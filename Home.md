@@ -15,5 +15,5 @@ Also, it would be interesting to take a look at these links:
   * [Google Group](https://groups.google.com/forum/#!forum/sodes-group)
 
 
-All the information about the project could be find in the Work Tracking page of the Wiki. Check it out: [[Work tracking]]
+All the information about the project could be find in the Work Tracking page of the Wiki. [Check it out!](https://github.com/raulvj/iso2-workingGroup_A02/wiki/Work-Tracking)
  
