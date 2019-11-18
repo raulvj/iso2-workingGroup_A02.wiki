@@ -36,4 +36,4 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /[[https://github.com/raulvj/iso2-workingGroup_A02/commit/646e1350d64cd5322710e66dd6bda25310949a6f][commit]]/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/1][pull request]]/
 * Iteration 4 Branch delay
-/Iteration 4 branch's creation suffers a delay of 1 day due to the appearance of a problem that prevented it4 branch from updating, this problem was solved (God bless Stackoverflow) and therefore the branch was created at /*11/18/2019*/ instead of /*11/17/2019*/, as stated in the project planification./
+/Iteration 4 branch's creation suffers a delay of 1 day due to the appearance of a problem that prevented it4 branch from updating, this problem was solved (God bless Stackoverflow) and therefore the branch was created at/ *11/18/2019* /instead of/ *11/17/2019* /, as stated in the project planification./
