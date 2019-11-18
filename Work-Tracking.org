@@ -36,7 +36,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /[[https://github.com/raulvj/iso2-workingGroup_A02/commit/646e1350d64cd5322710e66dd6bda25310949a6f][commit]]/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/1][pull request]]/
 * Iteration 1 Solving errors 
-/Today,/ *11/16/19* /after checking the code generated with VP tools, we have uploaded a new version that solve errors:/
+/Today/, *11/16/19* /after checking the code generated with VP tools, we have uploaded a new version that solve errors:/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/2/commits/1f1bbc3c02f6ac99ddce3dc259bc601b42db9fa3][commit]]/
 * Iteration 1 & Iteration 2 Merged 
 /On Sunday/ *11/17/19* /Iteration 1 pull request was done along with the merge of both pull request. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/2][iteration 1]]/
