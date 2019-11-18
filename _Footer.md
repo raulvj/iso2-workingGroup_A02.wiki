@@ -1,0 +1,2 @@
+# Iteration 4 Branch delay
+Iteration 4 branch's creation suffers a delay of 1 day due to the appearance of a problem that prevented it4 branch from updating, this problem was solved (God bless Stackoverflow) and therefore the branch was created at 11/18/2019 instead of 11/17/2019, as stated in the project planification
