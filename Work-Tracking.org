@@ -42,6 +42,6 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /On Sunday/ *11/17/19* /Iteration 1 pull request was done along with the merge of both pull request. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/2][iteration 1]]/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/1][iteration 2]]/
 * Iterating over the project. Week 2
-/Last week, iteration1 and iteration2 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the project team for their dedicated work. Now its time to begin with iterations 3 and 4.
+/Last week, iteration1 and iteration2 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the project team for their dedicated work. Now its time to begin with iterations 3 and 4./
 ##* Iteration 4 Branch delay
 /Iteration 4 branch's creation suffers a delay of 1 day due to the appearance of a problem that prevented it4 branch from updating, this problem was solved (God bless Stackoverflow) and therefore the branch was created at/ *11/18/2019* /instead of/ *11/17/2019* , /as stated in the project planification./
