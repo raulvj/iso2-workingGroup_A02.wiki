@@ -52,6 +52,6 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 
 ** /Oops! We almost lost a diagram/
 /On *11/18/2019* while the team was working in Iteration 3 and Iteration 4 we detect that one of the last week diagrams was missing./
-** /Iteration 3 & Iteration 24 Merged/ 
+** /Iteration 3 & Iteration 4 Merged/ 
 /On Sunday/ *11/24/19* /Both iterations were merged from their respective pull requests. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/4][iteration 3]]/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/3][iteration 4]]/
