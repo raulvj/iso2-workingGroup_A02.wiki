@@ -3,9 +3,9 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /The/ *10/04/2019* /we had our first meeting. Highlights include the selection of the working day and a work-distribution for this first week.  Anyway, if you want to see more about it check it out this link:/
 /[[https://drive.google.com/file/d/1Fmx2gvjrHKFervpXz7FUD2nGrcb0MXH-/view?usp=sharing.][Meeting Report 1]]/
 ** /Google sites,groups and docs creation/
-/Several days later we created the webpage, google groups and google docs on our weekly workday. Here are the links: [[https://sites.google.com/view/sodes][Webpage]]
+/Several days later we created the webpage, google groups and google docs on our weekly workday. Here are the links:/ [[https://sites.google.com/view/sodes][Webpage]]
 [[https://groups.google.com/forum/#!forum/sodes-group][Google Group]]
-[[https://drive.google.com/drive/folders/1R642HYijhSC7xChj7HjOVgJg1GXARgxD?usp=sharing][Google Docs]]/
+[[https://drive.google.com/drive/folders/1R642HYijhSC7xChj7HjOVgJg1GXARgxD?usp=sharing][Google Docs]]
 * Second Meeting. Github here we go!
 /The/ *10/11/19* /we had our second meeting, this one was far more adequate and professional due to our growth as a company. The group came into contact with [[https://github.com/raulvj/iso2-workingGroup_A02][Github]] and all its features. For more info check this link: [[https://drive.google.com/file/d/1iwZaXCWFKf-f626PkwcOHgMzwlJp0wR-/view?usp=sharing][Meeting Report 2]]/ 
 ** /Github wins the first battle./
