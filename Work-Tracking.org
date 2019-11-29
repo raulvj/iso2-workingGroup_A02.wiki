@@ -44,11 +44,11 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /On Sunday/ *11/17/19* /Iteration 1 pull request was done along with the merge of both pull request. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/2][iteration 1]]/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/1][iteration 2]]/
 * Skyrocketing Meeting
-/Today/, *11/13/19* /an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve. Those said changes will be added below in this section./
+/The/ *11/13/19* /an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve. Those said changes will be added below in this section./
 ** /Business Processes v1.1/
-/As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. Today/ *11/15/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.1]]/
+/As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. The/ *11/15/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.1]]/
 ** /Agenda modification/
-/Today/ *11/22/19* /, as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Cambiar este link por la agenda]]/
+/The/ *11/22/19* /, as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Cambiar este link por la agenda]]/
 * Iterating over the project. Week 2
 /Last week, iteration 1 and iteration 2 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the team for their dedicated work. Now its time to begin with iterations 3 and 4./
 ** /Iteration 4. Branch delay/
