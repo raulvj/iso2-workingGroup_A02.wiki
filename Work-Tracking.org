@@ -64,5 +64,5 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /Iteration 5 pull request's creation was not done by the iteration 5 manager, but instead was done by another group member delegated by the iteration 5 manager himself in order to help that person al levelize the number of tasks. Said pull request was created at/ *11/29/2019* /as stated in the project planification./
 ** /Iteration 5 Merged/ 
 /On Friday/ *11/29/19* /Iteration 5 has been merged from its respective pull request. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/5][iteration 5]]/
-* /Is it a bird?, is it a plane? no its *Maven*/
+* /Is it a bird?, is it a plane? no its Maven/
 /After several hard working sessions by our Maven delegation members it finally has been completed just at the deadline (/ *11/29/19* /). Check it out in the next link:/ [[https://github.com/raulvj/iso2-workingGroup_A02/tree/maven][Maven]]
