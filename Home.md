@@ -18,4 +18,4 @@ Also, it would be interesting to take a look at these links:
 
 All the information about the project could be find in the Work Tracking page of the Wiki. [Check it out!](https://github.com/raulvj/iso2-workingGroup_A02/wiki/Work-Tracking)
  
-If you want to see the [Self-Assesment](https://github.com/raulvj/iso2-workingGroup_A02/wiki/Self-assessment) it is here.
+If you want to see the [Self-Assessment](https://github.com/raulvj/iso2-workingGroup_A02/wiki/Self-assessment) it is here.
