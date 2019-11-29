@@ -22,7 +22,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /The/ *10/30/19* /we had our fourth meeting. We have planned to finish with iteration 0 this week in order to keep on working in the project. You can check all the info aboute the minute here: [[https://drive.google.com/file/d/1Dh7_U0fTN4P3nGltRuX2KXVdfjfp9tpv/view?usp=sharing][Meeting Report 4]]/
 ** /Growing in maturity/
 *** /Business Processes v1.0/
-/Last weekly workday we created a Business processes file to better specify how we do the things in our company. Today/ *11/04/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.0]]/
+/Last weekly workday we created a Business processes file to better specify how we do the things in our company. Today/ *11/04/19* /we have approved it.Check it out in this link: [[https://drive.google.com/file/d/1yHH1Q5jrq0zJwjvcmAwCJoUZ5btEyk72/view?usp=sharing][Business Processes v1.0]]/
 *** /Software Requirements Analysis Process v1.0/
 /We realised our requirements document was not according to our new Business Processes so we made it right, here's the link: [[https://drive.google.com/file/d/1AOY-Y-IluIvys54rsfkXdUQJfzZaKIBf/view?usp=sharing][Software Requirements v1.0]]/
 * Fifth Meeting. A little adjustment
@@ -48,7 +48,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 ** /Business Processes v1.1/
 /As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. The/ *11/15/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.1]]/
 ** /Agenda modification/
-/The/ *11/22/19*, /as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Cambiar este link por la agenda]]/
+/The/ *11/22/19*, /as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://drive.google.com/file/d/18gxSvF-OVeNajbB1BKf8sDKsKsEiUoVV/view?usp=sharing][Agenda]]/
 * Iterating over the project. Week 2
 /Last week, iteration 1 and iteration 2 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the team for their dedicated work. Now its time to begin with iterations 3 and 4./
 ** /Iteration 4. Branch delay/
@@ -61,7 +61,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 * Iterating over the project. Week 3
 /Last week, iteration 3 and iteration 4 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the team for their dedicated work. Now its time to begin with iteration 5./
 ** /Iteration 5. Task delegation/
-/Iteration 5 pull request's creation was not done by the iteration 5 manager, but instead was done by another group member delegated by the iteration 5 manager himself in order to help that person al levelize the number of tasks. Said pull request was created at/ *11/29/2019* /as stated in the project planification./
+/Iteration 5 pull request's creation was not done by the iteration 5 manager, but instead was done by another group member delegated by the iteration 5 manager himself in order to help that person al levelize the number of tasks. Said pull request was created at/ *11/29/2019* /as stated in the project planification. You can see the pull request in the next section./
 ** /Iteration 5 Merged/ 
 /On Friday/ *11/29/19* /Iteration 5 has been merged from its respective pull request. You can see all the information here:/ /[[https://github.com/raulvj/iso2-workingGroup_A02/pull/5][iteration 5]]/
 * /Is it a bird?, is it a plane? no its Maven/
