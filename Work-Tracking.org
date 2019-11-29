@@ -12,10 +12,10 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /The next weekly workday we proceeded to have a very frustrating and unsuccessful session but failing to achive the github configuration./
 * Third Meeting. Github, Maven and Requirements.
 /The/ *10/18/19* /we had our third meeting. As always, you can check all the info in this link: [[https://drive.google.com/file/d/1Do4rgBIslH9ahTETCSrzl6zub45-6l8s/view?usp=sharing][Meeting Report 3]]/
-** /We finally conquer Github. One small step for the group... /
+** /We finally conquer Github. One small step for the group.../
 /Despite the problems we had last week, we manage to solve Github configuration and finally conquer it. Thanks to our github workers that have been fast and we have finally been able to solve the problems./
 ** /Oh man...Maven will drive us crazy/
-/People in charge of learning about Maven had their first touch with it. They realize that its going to be hard, but sooner or later Maven will bend the knee. We will keep updating. /
+/People in charge of learning about Maven had their first touch with it. They realize that its going to be hard, but sooner or later Maven will bend the knee. We will keep updating./
 ** /First step: requirements/
 /Besides our Github conquer, last weekly workday we also extracted requirements. Check it out in this link: [[https://drive.google.com/file/d/1FWnjZTxHtZK-XPDonHuMVrNYE4URm9xY/view?usp=sharing][Requirements]]/
 * Fourth Meeting. The end of Iteration 0
