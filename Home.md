@@ -10,7 +10,7 @@ First of all, we would like to introduce the group members:
 
 
 Also, it would be interesting to take a look at these links:
-  * [Twitter](https://twitter.es/SODESberna)
+  * [Twitter](https://twitter.com/SODESberna)
   * [Google Site](https://sites.google.com/view/sodes)
   * [Google Group](https://groups.google.com/forum/#!forum/sodes-group)
 
