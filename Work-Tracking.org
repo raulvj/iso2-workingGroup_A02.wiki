@@ -37,6 +37,8 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /Today/, *11/13/19* /an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve. Those said changes will be added below in this section./
 *** /Business Processes v1.1/
 /As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. Today/ *11/15/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.1]]/
+*** /Agenda modification/
+/Today/ *11/22/19* /, as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Cambiar este link por la agenda]]/
 ** /Iteration 2. Pull request/
 /Today/, *11/15/19* /with the corresponding improvements to the several iteration 2 steps, by means of the VP code generation feature, the pull request has been generated. you can see both the commit and the push request here:/
 /[[https://github.com/raulvj/iso2-workingGroup_A02/commit/646e1350d64cd5322710e66dd6bda25310949a6f][commit]]/
@@ -51,7 +53,6 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 /Last week, iteration 1 and iteration 2 were developed in parallel as there are no dependencies between them. Everything went as planned so I would like to thank the team for their dedicated work. Now its time to begin with iterations 3 and 4./
 ** /Iteration 4. Branch delay/
 /Iteration 4 branch's creation suffers a delay of 1 day due to the appearance of a problem that prevented it4 branch from updating, this problem was solved (God bless Stackoverflow) and therefore the branch was created at/ *11/18/2019* /instead of/ *11/17/2019* , /as stated in the project planification./
-
 ** /Oops! We almost lost a diagram/
 /On *11/18/2019* while the team was working in Iteration 3 and Iteration 4 we detect that one of the last week diagrams was missing./
 ** /Iteration 3 & Iteration 4 Merged/ 
