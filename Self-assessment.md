@@ -2,7 +2,7 @@ Even though the project seemed to be quite complex at the very beginning, when i
 
 Personally, I think that the fact of having different specializations will help us a lot in the future, as we have learned how to work with people from other specialization and let us learned from them. Different ways of approaching goals, different adquired knowledge, but all contributed to the final delivery.
 
-I would like to thank Aarón, my second-in-command, for his dedicated work in the Software Engineering field. He definetly light us up when the concepts we were not clear.
+I would like to thank Aarón, my second-in-command, for his dedicated work in the Software Engineering field. He definitely light us up when the concepts we were not clear.
 
 Also, I would like to thank Enrique and José for giving a helping hand whenever it was needed. They were willing to do everything as they were told, literally.
 
