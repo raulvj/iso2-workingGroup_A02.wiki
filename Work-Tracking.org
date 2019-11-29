@@ -28,7 +28,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 * Fifth Meeting. A little adjustment
 /Today/, *11/08/19* /we had our fifth meeting. It is important to highlight the change we made on the way of working for the following weeks. Check it out on the next link: [[https://drive.google.com/file/d/1ZcipUv_8Bvp3GeLQ3j-TTdjCwwuU_MkZ/view?usp=sharing][Meeting Report 5]]/
 ** /Planning the future/
-/Yesterday/, *11/10/19* /the planification was finished. Everything about it is contained on this 2 files: [[https://drive.google.com/file/d/1XLpEgdokOq5Z_WLJxwC3GHzff3fCV-tB/view?usp=sharing][Project Planification v1.0]]/
+/Yesterday/, *11/10/19* /the planification was finished. Everything about it is contained on this 2 files: [[https://drive.google.com/file/d/1RD3_6rk7kx0ssQkOhVBuHnt6rjBU1wbd/view?usp=sharing][Project Planification v1.0]]/
 /[[https://drive.google.com/file/d/18gxSvF-OVeNajbB1BKf8sDKsKsEiUoVV/view?usp=sharing][Agenda & Costs]]/
 * Iterating over the project. Week 1
 /Yesterday/, *11/10/19* /the apropiate github branched were created and today/ *11/11/19* /the iterations 1 & 2 have begun./
@@ -45,7 +45,7 @@ Today we begin the work tracking in the wiki by explaining all our previous work
 * Skyrocketing Meeting
 /The/ *11/13/19* /an important meeting was held with the stakeholder. This specific meeting did not provide a minute or a file for us to share with you, but it gave us a lot of internal knowledge and inspiration to improve. Those said changes will be added below in this section./
 ** /Business Processes v1.1/
-/As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. The/ *11/15/19* /we have approved it.Check it out in this link: [[https://docs.google.com/document/d/1yOnb6Go3D7HQ4o0TCeP9B9TFUTlKI2r4Qa7kETKyLFs/edit?usp=sharing][Business Processes v1.1]]/
+/As a result of the previously mentioned meeting we have modified our Business processes file to better specify how we do the things in our company, thus creating a new version. The/ *11/15/19* /we have approved it.Check it out in this link: [[https://drive.google.com/file/d/14j26gmeQXXyoxM2lEDMJS5vF3CxVXbuA/view?usp=sharing][Business Processes v1.1]]/
 ** /Agenda modification/
 /The/ *11/22/19*, /as a result of the previously mentioned meeting we have modified our Agenda file to include iterations 0 & 6 which had not been included before. But we did not remember to create a new version of the file, and as a result losing the version 1.0. Check it out in this link: [[https://drive.google.com/file/d/18gxSvF-OVeNajbB1BKf8sDKsKsEiUoVV/view?usp=sharing][Agenda]]/
 * Iterating over the project. Week 2
